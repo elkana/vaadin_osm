@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-App<vaadin-map>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.map.App",
+            "projectName": "vaadin-map",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

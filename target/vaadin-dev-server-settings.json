@@ -1,0 +1,18 @@
+{
+  "frontendFolder": "/Users/erictarigan/git/vaadin/vaadin-map/src/main/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "/Users/erictarigan/git/vaadin/vaadin-map/src/main/frontend/generated/jar-resources",
+  "staticOutput": "/Users/erictarigan/git/vaadin/vaadin-map/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "/Users/erictarigan/git/vaadin/vaadin-map/target/classes/META-INF/VAADIN/config",
+  "frontendBundleOutput": "/Users/erictarigan/git/vaadin/vaadin-map/target/classes/META-INF/VAADIN/webapp",
+  "devBundleOutput": "/Users/erictarigan/git/vaadin/vaadin-map/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "/Users/erictarigan/git/vaadin/vaadin-map/target/dev-bundle/config",
+  "i18nOutput": "target/classes/vaadin-i18n",
+  "jarResourcesFolder": "/Users/erictarigan/git/vaadin/vaadin-map/src/main/frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "/Users/erictarigan/git/vaadin/vaadin-map/target/sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}

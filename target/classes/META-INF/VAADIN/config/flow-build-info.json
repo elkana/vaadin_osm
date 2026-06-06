@@ -1,0 +1,18 @@
+{
+  "productionMode" : false,
+  "eagerServerLoad" : false,
+  "npmFolder" : "/Users/erictarigan/git/vaadin/vaadin-map",
+  "node.version" : "v22.22.2",
+  "node.download.root" : "https://nodejs.org/dist/",
+  "frontendFolder" : "/Users/erictarigan/git/vaadin/vaadin-map/src/main/frontend",
+  "connect.javaSourceFolder" : "/Users/erictarigan/git/vaadin/vaadin-map/src/main/java",
+  "javaResourceFolder" : "/Users/erictarigan/git/vaadin/vaadin-map/src/main/resources",
+  "connect.applicationProperties" : "/Users/erictarigan/git/vaadin/vaadin-map/src/main/resources/application.properties",
+  "connect.openApiFile" : "/Users/erictarigan/git/vaadin/vaadin-map/target/generated-resources/openapi.json",
+  "project.frontend.generated" : "/Users/erictarigan/git/vaadin/vaadin-map/src/main/frontend/generated",
+  "pnpm.enable" : false,
+  "bun.enable" : false,
+  "require.home.node" : false,
+  "build.folder" : "target",
+  "react.enable" : true
+}
